@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Header */
+#linear {
+    background-image: linear-gradient(
+        to bottom right,
+        rgb(177, 38, 38) 25%,
+        rgb(248, 10, 10) 50%
+    );
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 25px;
+    width: 100%;
+}
+
+header h1 {
+    color: beige;
+    font-size: clamp(28px, 5vw, 55px);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px 30px;
+    background-color: beige;
+}
+
+.hero-t {
+    width: 50%;
+}
+
+.hero-t h2 {
+    font-size: 25px;
+}
+
+.hero-t h1 {
+    font-size: clamp(35px, 5vw, 50px);
+}
+
+.hero-t pre {
+    font-size: 17px;
+    white-space: pre-wrap;
+}
+
+.hero-t span {
+    font-size: 20px;
+}
+
+.image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.image img {
+    width: 100%;
+    max-width: 550px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 10px 10px 15px rgb(192, 47, 100);
+}
+
+/* About Section */
+.jack {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 30px;
+    background-color: beige;
+}
+
+.num {
+    width: 50%;
+}
+
+.num img {
+    width: 100%;
+    max-width: 550px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px brown;
+    margin: 0;
+}
+
+.tag {
+    width: 50%;
+}
+
+.tag h1 {
+    font-size: 32px;
+}
+
+.tag p {
+    margin: 15px 0;
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Courses Section */
+.a {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px;
+    background-color: beige;
+}
+
+.a .b {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.a .c,
+.a .d,
+.a .e,
+.a .f {
+    background-color: aquamarine;
+    padding: 45px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px;
+    text-align: center;
+}
+
+/* Faculty Section */
+.z {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    background-color: beige;
+    text-align: center;
+    padding: 30px;
+}
+
+.z .y {
+    grid-column: 1 / -1;
+}
+
+.m {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.x, .w, .v {
+    background-color: rgb(234, 137, 137);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px;
+    padding: 20px;
+    margin: 0;
+}
+
+.x img, .w img, .v img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 15px auto;
+}
+
+.z p {
+    margin: 8px;
+}
+
+/* Events Section */
+.zr {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    background-color: beige;
+    text-align: center;
+    padding: 30px;
+}
+
+.zr .yr {
+    grid-column: 1 / -1;
+}
+
+.mr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.xr, .wr, .vr {
+    background-color: rgb(173, 185, 241);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px;
+    min-height: 230px;
+    padding: 30px 20px;
+    font-size: 20px;
+    margin: 0;
+}
+
+.xr p, .wr p, .vr p {
+    margin-top: 35px;
+}
+
+/* Contact Section */
+.erp {
+    background-color: beige;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.erp h1 {
+    margin-bottom: 30px;
+}
+
+.erp p {
+    font-size: 20px;
+    margin: 10px;
+}
+
+hr {
+    height: 4px;
+    background-color: black;
+    border: none;
+}
+
+pre {
+    font-size: 18px;
+    padding: 30px;
+    white-space: pre-wrap;
+}
+
+/* Footer */
+footer {
+    background-color: brown;
+    color: white;
+    text-align: center;
+}
+@media (max-width: 992px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 20px;
+    }
+
+    .image img {
+        height: 280px;
+    }
+
+    .a {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .m {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mr {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* Header */
+    header {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    nav ul {
+        gap: 12px;
+        justify-content: center;
+    }
+
+    ul li a {
+        font-size: 15px;
+    }
+    .hero {
+        flex-direction: column;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .hero-t {
+        width: 100%;
+    }
+
+    .hero-t h1 {
+        font-size: 38px;
+    }
+
+    .hero-t pre {
+        font-size: 15px;
+        padding: 20px 0;
+    }
+
+    .image {
+        width: 100%;
+    }
+
+    .image img {
+        width: 100%;
+        height: 220px;
+    }
+    .jack {
+        flex-direction: column;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .num {
+        width: 100%;
+    }
+
+    .num img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .tag {
+        width: 100%;
+    }
+
+    .tag h1 {
+        font-size: 28px;
+        justify-content: center;
+    }
+    .a {
+        grid-template-columns: 1fr;
+        padding: 20px 15px;
+        gap: 18px;
+    }
+
+    .a .c,
+    .a .d,
+    .a .e,
+    .a .f {
+        padding: 30px 15px;
+    }
+    .m {
+        grid-template-columns: 1fr;
+    }
+
+    .x img, .w img, .v img {
+        width: 150px;
+        height: 150px;
+    }
+    .mr {
+        grid-template-columns: 1fr;
+    }
+
+    .xr, .wr, .vr {
+        min-height: 180px;
+        font-size: 18px;
+    }
+    .erp p {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+    footer pre {
+        font-size: 14px;
+        text-align: center;
+        padding: 20px 10px;
+    }
+}
+</style>
+</head>
+<body>
+    <header id="linear">
+    <h1>🎓ABC College</h1>
+    <nav>
+    <ul>
+        <li><a href="#he">Home</a></li>
+        <li><a href="#ma">About</a></li>
+        <li><a href="#na">Course</a></li>
+        <li><a href="#va">Faculty</a></li>
+        <li><a href="#za">Events</a></li>
+        <li><a href="#la">Contact</a></li>
+    </ul>
+    </nav>
+</header>
+<section class="hero" id="he">
+    <div class="hero-t">
+        <h2>Welcome to</h2>
+        <h1>ABC College</h1>
+        <i><p>Learn<span>●</span>Grow<span>●</span>Achieve</p>
+        <pre>Bulding Knowledge, developing skills and creating opportunities for
+a beeter future.
+        </pre></i>
+         <a href="#"><img src="explore.webp" width="200"></a>
+        </div>
+        <div class="image"><img src="image.png"></div>
+</section><hr>  <hr>
+<section class="jack" id="ma">
+        <div class="num"><img src="https://t4.ftcdn.net/jpg/09/74/29/39/360_F_974293912_OcQtUzCi48ron3vXSoqVCLAr23VqHXoC.jpg"></div>
+        <div class="tag">
+            <h1>About our college</h1>
+            <p>ABC provides quality education and practical learning opportunities to students. Our aim to prepare students for successful careers.</p>
+            <p>Wre offer experienced facilities and various academic programes.</p>
+        </div>
+</section>
+<section class="a" id="na">
+    <div class="b"><hr><center><h1>Our Popular Courses</h1></center><hr></div>
+    <div class="c">
+        <h2>BCA</h2>
+        <p>Bachelor of computer application</p>
+    </div>
+    <div class="d" >
+        <h2>MCA</h2>
+        <p>Master of computer application</p>
+    </div>
+    <div class="e">
+        <h2>BBA</h2>
+        <p>Bachelor of Business Administrative</p>
+    </div>
+    <div class="f">
+        <h2>MBA</h2>
+        <p>Master Of Business Administration</p>
+    </div>
+</section>
+<section class="z" id="va">
+    <div class="y"><hr><center><h1>Meet Our Faculty</h1></center><hr></div>
+    <div class="m">
+    <div class="x">
+        <center><img src="https://res.cloudinary.com/dipzpwbbk/image/upload/v1786350660/indian_man_passport_photo_before_q3xijr.webp"></center>
+         <p>Rahul Sharma</p>
+        <p><a href="#">Computer Science</a></p>
+    </div>
+    <div class="w">
+        <img src="https://res.cloudinary.com/dipzpwbbk/image/upload/v1786350661/indian_girl_passport_photo_before.webp_r36pb0.webp">
+        <p>Priya Verma</p>
+        <p><a href="#">Mathematics</a></p>
+    </div>
+    <div class="v">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLs3cgZjB2jar6CGV2PsOhCa9knjohE3wNVPlAUmjRgra_BKdUF4iNfzta&s=10">
+        <p>Aman Gupta</p>
+        <p><a href="#">Management</a></p>
+    </div>
+    </div>
+</section>
+<section class="zr" id="za">
+    <div class="yr"><hr><center><h1>Upcoming Events</h1></center><hr></div>
+    <div class="mr">
+    <div class="xr">
+        <h2>Test Fest</h2>
+        <p>Join us for a technology and innovation event.</p>
+    </div>
+    <div class="wr">
+        <h2>Annual Function</h2>
+        <p>Celebrate talent, culture and achievement.</p>
+    </div>
+    <div class="vr">
+        <h2>Sports Day</h2>
+        <p>Participate in exciting sports competition.</p>
+    </div>
+    </div>
+</section>
+<section id="la">
+    <div class="erp"><hr>
+       <center><h1>Contact Us<hr></h1>
+        <p>Email: <a href="mail to">info@abcollege.com</a></p>
+        <p>Phone:<a href="phone to"> +91 98765 43210</a></p></center>
+    </div>
+</section>
+<footer>
+    <pre>@ 2026 ABC College.All Rights Reserved.                                                               Email: info@abccollege.com</pre>
+</footer>
+</body>
+</html>
