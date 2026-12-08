@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #linear{
+            background-image: linear-gradient(to bottom right, rgb(177, 38, 38) 25%,rgb(248, 10, 10) 50%);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            
+        }
+        header{
+            background-color: beige;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            top: 0;
+        }
+        header h1{
+            color: beige;
+            font-size: 75px;
+            margin: 0;
+        }
+        nav ul{
+            display:flex;
+            list-style: none;
+            gap: 20px;
+        }
+        ul li a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+        .hero{
+            display: flex;
+            align-items: center;
+            padding: 30px 20px;
+            background-color: beige;
+        }
+        .hero-t{
+            width: 50%;
+        }
+        .hero-t h2{
+            font-size: 25px;
+        }
+        .hero-t h1{
+            font-size: 50px;
+        }
+        .hero-t pre{
+            font-size: 20px;
+        }
+        .hero-t span{
+            font-size: 20px;
+        }
+        .image{
+            width: 50%;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .image img{
+            height: 320px;
+            width: 1000px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 20px 15px 15px rgb(192, 47, 100);
+            align-self: center;
+        }
+        .jack{
+            background-color: beige;
+        }
+        .num{
+            width: 50%;
+        }
+        .num img{
+            margin:20px;
+            height: 320px;
+            width: 700px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 20px 15px 30px brown;
+            align-self: center;
+        }
+        .jack{
+             display: flex;
+            align-items: center;
+            padding: 30px 20px;
+        }
+        .tag h1{
+            width: 50%;
+            display: flex;
+            justify-content: flex-start;
+        }
+        .tag p{
+            margin: 10px;
+            font-size: larger;
+            font-style: italic;
+        }
+        .a{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap : 25px;
+             background-color: beige;
+        }
+        .a .b{
+            grid-column: 1 / -1;
+            text-align: center;
+        }
+        .a .c{
+            background-color: aquamarine;
+            padding: 45px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .a .d{
+            background-color: aquamarine;
+            padding: 45px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .a .e{
+            background-color: aquamarine;
+            padding: 45px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .a .f{
+            background-color: aquamarine;
+            padding: 45px 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .z{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap : 33px;
+             background-color: beige;
+        }
+        .z .y{
+            grid-column: 1 / -1;
+        }
+        .z .x{
+            background-color:  rgb(234, 137, 137);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .x img{
+            height: 200px;
+            width: 200px;
+            border-radius: 10000px;
+        }
+        .z .w{
+            background-color: rgb(234, 137, 137);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .w img{
+            height: 200px;
+            width: 200px;
+            border-radius: 10000px;
+        }
+        .z .v{
+            background-color: rgb(234, 137, 137);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+        }
+        .v img{
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        img{
+            margin: 25px;
+        }
+        .z {
+            text-align: center;
+            padding: 30px;
+            }
+        .m {
+            display: flex;
+            gap:25px;
+            justify-content: space-around;
+        }
+        .x{
+            margin-right: 330px;
+        }
+        .w{
+            margin-right: 330px;
+        }
+        .zr{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap : 33px;
+             background-color: beige;
+        }
+        .zr .yr{
+            grid-column: 1 / -1;
+        }
+        .zr .xr{
+            background-color: rgb(173, 185, 241);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            height: 250px;
+            width: 250px;
+        }
+        .zr .wr{
+            background-color: rgb(173, 185, 241);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            height: 250px;
+            width: 250px;
+        }
+        .zr .vr{
+            background-color: rgb(173, 185, 241);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px;
+            height: 250px;
+            width: 250px;
+        }
+        .zr {
+            text-align: center;
+            padding: 30px;
+            }
+        .mr {
+            display: flex;
+            gap:25px;
+            justify-content: space-around;
+        }
+        .xr{
+            margin-right: 330px;
+            font-size: 25px;
+        }
+        .wr{
+            margin-right: 330px;
+            font-size: 25px;
+        }
+        .vr{
+            font-size: 25px;
+        }
+        .xr p{
+            margin-top: 40px;
+        }
+        .wr p{
+            margin-top: 40px;
+        }
+        .vr p{
+            margin-top: 40px;
+        }
+        .erp{
+            background-color: beige;
+        }
+        .erp h1{
+            margin-bottom: 30px;
+        }
+        .erp p{
+            font-size: 20px;
+        }
+        .erp pre{
+            font-size: 20px;
+        }
+        hr{
+            height: 4px;
+            color: black;
+        }
+        pre{
+            font-size: 20px;
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+        footer{
+            background-color: brown;
+        }
+    </style>
+</body>
+<header id="linear">
+    <h1>🎓ABC College</h1>
+    <nav>
+    <ul>
+        <li><a href="#he">Home</a></li>
+        <li><a href="#ma">About</a></li>
+        <li><a href="#na">Course</a></li>
+        <li><a href="#va">Faculty</a></li>
+        <li><a href="#za">Events</a></li>
+        <li><a href="#la">Contact</a></li>
+    </ul>
+    </nav>
+</header>
+<section class="hero" id="he">
+    <div class="hero-t">
+        <h2>Welcome to</h2>
+        <h1>ABC College</h1>
+        <i><p>Learn<span>●</span>Grow<span>●</span>Achieve</p>
+        <pre>Bulding Knowledge, developing skills and creating opportunities for
+a beeter future.
+        </pre></i>
+         <a href="#"><img src="explore.webp" width="200"></a>
+        </div>
+        <div class="image"><img src="image.png"></div>
+</section><hr>  <hr>
+<section class="jack" id="ma">
+        <div class="num"><img src="https://t4.ftcdn.net/jpg/09/74/29/39/360_F_974293912_OcQtUzCi48ron3vXSoqVCLAr23VqHXoC.jpg"></div>
+        <div class="tag">
+            <h1>About our college</h1>
+            <p>ABC provides quality education and practical learning opportunities to students. Our aim to prepare students for successful careers.</p>
+            <p>Wre offer experienced facilities and various academic programes.</p>
+        </div>
+</section>
+<section class="a" id="na">
+    <div class="b"><hr><center><h1>Our Popular Courses</h1></center><hr></div>
+    <div class="c">
+        <h2>BCA</h2>
+        <p>Bachelor of computer application</p>
+    </div>
+    <div class="d" >
+        <h2>MCA</h2>
+        <p>Master of computer application</p>
+    </div>
+    <div class="e">
+        <h2>BBA</h2>
+        <p>Bachelor of Business Administrative</p>
+    </div>
+    <div class="f">
+        <h2>MBA</h2>
+        <p>Master Of Business Administration</p>
+    </div>
+</section>
+<section class="z" id="va">
+    <div class="y"><hr><center><h1>Meet Our Faculty</h1></center><hr></div>
+    <div class="m">
+    <div class="x">
+        <center><img src="https://res.cloudinary.com/dipzpwbbk/image/upload/v1786350660/indian_man_passport_photo_before_q3xijr.webp"></center>
+         <p>Rahul Sharma</p>
+        <p><a href="#">Computer Science</a></p>
+    </div>
+    <div class="w">
+        <img src="https://res.cloudinary.com/dipzpwbbk/image/upload/v1786350661/indian_girl_passport_photo_before.webp_r36pb0.webp">
+        <p>Priya Verma</p>
+        <p><a href="#">Mathematics</a></p>
+    </div>
+    <div class="v">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLs3cgZjB2jar6CGV2PsOhCa9knjohE3wNVPlAUmjRgra_BKdUF4iNfzta&s=10">
+        <p>Aman Gupta</p>
+        <p><a href="#">Management</a></p>
+    </div>
+    </div>
+</section>
+<section class="zr" id="za">
+    <div class="yr"><hr><center><h1>Upcoming Events</h1></center><hr></div>
+    <div class="mr">
+    <div class="xr">
+        <h2>Test Fest</h2>
+        <p>Join us for a technology and innovation event.</p>
+    </div>
+    <div class="wr">
+        <h2>Annual Function</h2>
+        <p>Celebrate talent, culture and achievement.</p>
+    </div>
+    <div class="vr">
+        <h2>Sports Day</h2>
+        <p>Participate in exciting sports competition.</p>
+    </div>
+    </div>
+</section>
+<section id="la">
+    <div class="erp"><hr>
+       <center><h1>Contact Us<hr></h1>
+        <p>Email: <a href="mail to">info@abcollege.com</a></p>
+        <p>Phone:<a href="phone to"> +91 98765 43210</a></p></center>
+    </div>
+</section>
+<footer>
+    <pre>@ 2026 ABC College.All Rights Reserved.                                                               Email: info@abccollege.com</pre>
+</footer>
+</html>
