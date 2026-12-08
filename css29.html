@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoGallery</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+        }
+             body{
+        font-family: Arial, sans-serif;
+        background-color: #f1faee;
+        }
+        
+        header{
+            display: flex; 
+            flex-direction: column;
+            align-items: center;
+            color: #d8f3dc;
+            background-color:#589f21 ;
+        }
+        section{
+            margin: 15px;
+            padding: 10px;
+            min-height: 100vh;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        section img{
+            height: 250px;
+             object-fit: cover;
+            min-width: 250px;
+            max-width: 400px;
+            flex-grow:1;
+            border-radius: 5%;
+            box-shadow: 5px 6px 12px rgba(1, 2, 2, 0.501);
+            transition:all 0.3s ease;
+            cursor:pointer;
+        }
+        section img:hover{
+            transform:rotate(-2deg) scale(1.1);
+            box-shadow:2px 3px 6px rgba(1,0,4,0.3);
+
+        }
+        section img:nth-child(2n+1):hover{
+            transform:rotate(2deg) scale(1.08);
+        }
+
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Wonders of Nature</h1>
+        <h2>Lets Explore....</h2>
+    </header>
+    <section>
+    <img src="https://miro.medium.com/v2/resize:fit:1400/1*YgxAzCcnQf0UVXTjt9QTPg.jpeg" alt="Trees">
+    <img src="https://thumbs.dreamstime.com/b/exploring-beauty-nature-macro-view-leaf-covered-dew-drops-stunning-image-captures-close-up-adorned-sparkling-359316438.jpg" alt="leaves" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBeSHc8fm_R455X4C5_0SfyRhlW24wZWARjSXIwA3DZg&s=10" alt="Waterfall" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4vNTJIUV8dl6dvmlraKLGmkxG3QMMlG3mwmGHs4jfOaflAkZZGzxNffG&s=10" alt="Sunset" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCfbQ5vMAHfuM_cqAzIkc6J49ZDmQWMT-3UNKYPbcnlzodKPq0UkQwAlo&s=10" alt="Fog" loading="lazy">
+    <img src="https://i.pinimg.com/736x/57/b6/1b/57b61b3625f95d3a7c4c72e68273a9a7.jpg" alt="Pink Trees">
+    <img src="https://www.britannica.com/cdn/23/256823-101-11E00D74/images/image-2.jpg" alt="Peacock" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-VFRLkBimHU28Px1XqHZCA2cgMDB9XRvDD5P4rnHiJys7Afcl9mHjpZBP&s=10" alt="Mountain" loading="lazy">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CBJorho6YGePkRtqPY5gj9l2RwFyfdqGTNlddvpwwLiN5b6RyrkbjMJo&s=10" alt="Nature" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1513165400426-a8371fb94fbd?q=80&w=1306&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" loading="lazy">
+    </section>
+    
+</body>
+</html>
